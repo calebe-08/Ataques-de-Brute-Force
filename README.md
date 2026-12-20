@@ -2,13 +2,7 @@
 
 - Simulação de Ataques em Brute Force - Medusa
 
- Sobre o projeto
-Projeto prático desenvolvido durante o
-bootcamp de Cibersegurança da DIO.
-
-O objetivo foi estudar ataques de força
-bruta em um ambiente controlado, utilizando
-Kali Linux e a ferramenta Medusa.
+ Projeto prático desenvolvido durante o bootcamp de Cibersegurança da DIO. O objetivo foi estudar ataques de força bruta em um ambiente controlado, utilizando Kali Linux e a ferramenta Medusa.
 
  Ferramentas utilizadas
 - Kali Linux
