@@ -1,7 +1,6 @@
 # Ataques-em-Brute-Force
 
-- README.md
- Simulação de Ataques em Brute Force - Medusa
+- Simulação de Ataques em Brute Force - Medusa
 
  Sobre o projeto
 Projeto prático desenvolvido durante o
